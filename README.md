@@ -1,20 +1,46 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# LinkBloom
 
-# Run and deploy your AI Studio app
+LinkBloom is a LinkedIn posting automation tool. Generate, preview, and publish LinkedIn posts using AI.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/2e8f06c2-f45f-4282-9519-eb4c0726568a
+- Generate engaging LinkedIn posts using AI (Google Gemini, OpenAI, Anthropic Claude).
+- Customize post length, type, tone, and style.
+- Preview generated posts before publishing.
+- Save posts as drafts and view history.
+- Manage API keys and LinkedIn integration settings.
 
-## Run Locally
+## Getting Started
 
-**Prerequisites:**  Node.js
+1. Clone the repository.
+2. Install dependencies:
+   \`\`\`bash
+   npm install
+   \`\`\`
+3. Start the development server:
+   \`\`\`bash
+   npm run dev
+   \`\`\`
+4. Open your browser and navigate to \`http://localhost:3000\`.
 
+## Configuration
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+To use the AI generation features, you will need to configure your API keys in the Settings page of the application.
+
+- **Google Gemini API Key:** Required for using the Gemini model.
+- **OpenAI API Key:** Required for using OpenAI models.
+- **Claude API Key:** Required for using Anthropic Claude models.
+
+To publish directly to LinkedIn, you will need to configure your LinkedIn Client ID, Client Secret, and Access Token in the Settings page.
+
+## Technologies Used
+
+- React
+- TypeScript
+- Tailwind CSS
+- Vite
+- Express
+- Better SQLite3
+- Google Gen AI SDK
+- OpenAI SDK
+- Anthropic SDK
